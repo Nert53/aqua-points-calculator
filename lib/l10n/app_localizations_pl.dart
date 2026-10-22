@@ -37,7 +37,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get limitsText =>
-      '1) MŚ i Igrzyska Olimpijskie: Limity są pobierane od World Aquatics. Dla niektórych krajów mogą być trudniejsze. Kwalifikacje pływackie trwają od 1 marca 2027 do 18 czerwca 2028 (włącznie). Limity B są ustalane poprzez dodanie 1% do czasu A. Limity na 50 m (z wyjątkiem stylu dowolnego) są ważne tylko dla pływaków już zakwalifikowanych w innej konkurencji. Bezpośrednia kwalifikacja na 50 m odbywa się poprzez Puchar Świata w pływaniu. \n\n2) Mistrzostwa Europy i Uniwersjada: Limity obowiązują dla Czech Aquatics, a dla każdej innej federacji będą inne. Czeskie limity opierają się na 16. lub 8. miejscu z najlepszych wyników ostatnich 3 Mistrzostw Europy lub ostatniej Uniwersjady.';
+      '**1) MŚ i Igrzyska Olimpijskie**: Limity są pobierane od World Aquatics. Dla niektórych krajów mogą być trudniejsze. Kwalifikacje pływackie trwają od 1 marca 2027 do 18 czerwca 2028 (włącznie). Limity B są ustalane poprzez dodanie 1% do czasu A. Limity na 50 m (z wyjątkiem stylu dowolnego) są ważne tylko dla pływaków już zakwalifikowanych w innej konkurencji. Bezpośrednia kwalifikacja na 50 m odbywa się poprzez Puchar Świata w pływaniu. \n\n**2) Mistrzostwa Europy i Uniwersjada**: Limity obowiązują dla Czech Aquatics, a dla każdej innej federacji będą inne. Czeskie limity opierają się na 16. lub 8. miejscu z najlepszych wyników ostatnich 3 Mistrzostw Europy lub ostatniej Uniwersjady.';
 
   @override
   String get men => 'Mężczyźni';
@@ -158,7 +158,7 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get pointsSeasonText =>
-      'Ponieważ niektóre federacje używają starszych tabel punktowych do własnych celów, dodaliśmy możliwość ich wyboru. Dla osób nieznających tych terminów, wyjaśniamy. \n\nNa przykład opcja „sezon 24/25” oznacza, że punkty są obliczane według tabel opublikowanych 01.09.2024 dla krótkiego basenu i 01.01.2025 dla długiego basenu. Tabele są ważne przez rok od daty publikacji. \n\nJeśli pojawia się nowy sezon zimowy (krótki basen), a nadal nie ma nowych tabel dla sezonu letniego (długi basen), używane są ostatnie letnie tabele.';
+      'Ponieważ niektóre federacje używają starszych tabel punktowych do własnych celów, dodaliśmy możliwość ich wyboru. Dla osób nieznających tych terminów, wyjaśniamy. \n\nNa przykład opcja *sezon 24/25* oznacza, że punkty są obliczane według tabel opublikowanych 01.09.2024 dla krótkiego basenu i 01.01.2025 dla długiego basenu. Tabele są ważne przez rok od daty publikacji.';
 
   @override
   String get disciplineNotExist => 'Wybrana dyscyplina nie istnieje!';
@@ -217,6 +217,21 @@ class AppLocalizationsPl extends AppLocalizations {
 
   @override
   String get cityMunich => 'Monachium';
+
+  @override
+  String get cityIstanbul => 'Stambuł';
+
+  @override
+  String get cityChungcheong => 'Chungcheong';
+
+  @override
+  String get cityLignano => 'Lignano';
+
+  @override
+  String get cityBjelovar => 'Bjelovar';
+
+  @override
+  String get cityUnknown => 'Nieznane';
 
   @override
   String get olympics => 'Olympiada';

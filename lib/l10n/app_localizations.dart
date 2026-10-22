@@ -161,7 +161,7 @@ abstract class AppLocalizations {
   /// No description provided for @limitsText.
   ///
   /// In en, this message translates to:
-  /// **'1) Olympics: Limits are taken from the World Aquatics. For some countries may be harder. Qualification for swimming is from 1 March 2027 to 18 June 2028 (include). B limits are determined by adding 1 % to the A time. Limits for 50s (except freestyle) are only valid for swimmers already qualified in any other event. Direct qualification for 50s is done through Swimming World Cup. \n\n2) Europeans and Universiade: Limits are valid for Czech Aquatics and for any other federation it will be different. Czech limits are based on 16th or 8th place on the best of last 3 European Championships or one last Universiade.'**
+  /// **'**1) Olympics and Worlds**: Limits are taken from the World Aquatics. For some countries may be harder. Qualification for swimming is from 1 March 2027 to 18 June 2028 (include). B limits are determined by adding 1 % to the A time. Limits for 50s (except freestyle) are only valid for swimmers already qualified in any other event. Direct qualification for 50s is done through Swimming World Cup. \n\n**2) Europeans and Universiade**: Limits are valid for Czech Aquatics and for any other federation it will be different. Czech limits are based on 16th or 8th place on the best of last 3 European Championships or one last Universiade.'**
   String get limitsText;
 
   /// No description provided for @men.
@@ -401,7 +401,7 @@ abstract class AppLocalizations {
   /// No description provided for @pointsSeasonText.
   ///
   /// In en, this message translates to:
-  /// **'Because some fedarations use older points tables for their own purposes, we have added the possibility to choose it. For the people unfamiliar with these terms, let us explain it. \n\nFor example the option of \'season 24/25\' means that the points are calculated according to tables released in 01. 09. 2024 for short course and in 01. 01. 2025 for long course. The tables are valid for one year from the release date. \n\nIf there is new winter season (short course) and there is still no new tables for summer season (long course), the last summer tables are used.'**
+  /// **'Because some fedarations use older points tables for their own purposes, we have added the possibility to choose it. For the people unfamiliar with these terms, let us explain it. \n\nFor example the option of *season 24/25* means that the points are calculated according to tables released in 01. 09. 2024 (short course) or 01. 01. 2025 (long course). The tables are valid for one year from the release date.'**
   String get pointsSeasonText;
 
   /// No description provided for @disciplineNotExist.
@@ -511,6 +511,36 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Munich'**
   String get cityMunich;
+
+  /// No description provided for @cityIstanbul.
+  ///
+  /// In en, this message translates to:
+  /// **'Istanbul'**
+  String get cityIstanbul;
+
+  /// No description provided for @cityChungcheong.
+  ///
+  /// In en, this message translates to:
+  /// **'Chungcheong'**
+  String get cityChungcheong;
+
+  /// No description provided for @cityLignano.
+  ///
+  /// In en, this message translates to:
+  /// **'Lignano'**
+  String get cityLignano;
+
+  /// No description provided for @cityBjelovar.
+  ///
+  /// In en, this message translates to:
+  /// **'Bjelovar'**
+  String get cityBjelovar;
+
+  /// No description provided for @cityUnknown.
+  ///
+  /// In en, this message translates to:
+  /// **'Unknown'**
+  String get cityUnknown;
 
   /// No description provided for @olympics.
   ///

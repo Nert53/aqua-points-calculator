@@ -37,7 +37,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get limitsText =>
-      '1) WM und Olympia: Die Limits werden von World Aquatics übernommen. Für einige Länder können sie härter sein. Die Qualifikation für das Schwimmen läuft vom 1. März 2027 bis zum 18. Juni 2028 (einschließlich). B-Limits werden durch Aufschlag von 1 % auf die A-Zeit ermittelt. Limits für 50 m (außer Freistil) gelten nur für Schwimmer, die bereits in einem anderen Wettbewerb qualifiziert sind. Die direkte Qualifikation für 50 m erfolgt über den Schwimm-Weltcup. \n\n2) EM und Universiade: Die Limits gelten für Czech Aquatics und werden für jeden anderen Verband unterschiedlich sein. Die tschechischen Limits basieren auf dem 16. oder 8. Platz der besten der letzten 3 Europameisterschaften oder der letzten Universiade.';
+      '**1) WM und Olympia**: Die Limits werden von World Aquatics übernommen. Für einige Länder können sie härter sein. Die Qualifikation für das Schwimmen läuft vom 1. März 2027 bis zum 18. Juni 2028 (einschließlich). B-Limits werden durch Aufschlag von 1 % auf die A-Zeit ermittelt. Limits für 50 m (außer Freistil) gelten nur für Schwimmer, die bereits in einem anderen Wettbewerb qualifiziert sind. Die direkte Qualifikation für 50 m erfolgt über den Schwimm-Weltcup. \n\n**2) EM und Universiade**: Die Limits gelten für Czech Aquatics und werden für jeden anderen Verband unterschiedlich sein. Die tschechischen Limits basieren auf dem 16. oder 8. Platz der besten der letzten 3 Europameisterschaften oder der letzten Universiade.';
 
   @override
   String get men => 'Männer';
@@ -158,7 +158,7 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get pointsSeasonText =>
-      'Da einige Föderationen ältere Punktetabellen für eigene Zwecke verwenden, haben wir die Möglichkeit hinzugefügt, diese auszuwählen. Für diejenigen, die mit diesen Begriffen nicht vertraut sind, erklären wir es. \n\nDie Option \'Saison 24/25\' bedeutet zum Beispiel, dass die Punkte gemäß den Tabellenausgaben vom 01.09.2024 für Kurzbahn und vom 01.01.2025 für Langbahn berechnet werden. Die Tabellen sind ab dem Veröffentlichungsdatum ein Jahr lang gültig. \n\nWenn eine neue Wintersaison (Kurzbahn) und noch keine neuen Tabellen für die Sommersaison (Langbahn) vorliegen, werden die letzten Sommer-Tabellen verwendet.';
+      'Da einige Föderationen ältere Punktetabellen für eigene Zwecke verwenden, haben wir die Möglichkeit hinzugefügt, diese auszuwählen. Für diejenigen, die mit diesen Begriffen nicht vertraut sind, erklären wir es. \n\nDie Option *Saison 24/25* bedeutet zum Beispiel, dass die Punkte gemäß den Tabellenausgaben vom 01.09.2024 für Kurzbahn und vom 01.01.2025 für Langbahn berechnet werden. Die Tabellen sind ab dem Veröffentlichungsdatum ein Jahr lang gültig.';
 
   @override
   String get disciplineNotExist => 'Ausgewählte Disziplin gibt es nicht!';
@@ -217,6 +217,21 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get cityMunich => 'München';
+
+  @override
+  String get cityIstanbul => 'Istanbul';
+
+  @override
+  String get cityChungcheong => 'Chungcheong';
+
+  @override
+  String get cityLignano => 'Lignano';
+
+  @override
+  String get cityBjelovar => 'Bjelovar';
+
+  @override
+  String get cityUnknown => 'Unbekannt';
 
   @override
   String get olympics => 'Olympische';

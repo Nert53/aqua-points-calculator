@@ -100,10 +100,18 @@ String getLocalizedCity(BuildContext context, String city) {
       return AppLocalizations.of(context)!.cityLublin;
     case 'munich':
       return AppLocalizations.of(context)!.cityMunich;
+    case 'istanbul':
+      return AppLocalizations.of(context)!.cityIstanbul;
+    case 'chungcheong':
+      return AppLocalizations.of(context)!.cityChungcheong;
+    case 'lignano':
+      return AppLocalizations.of(context)!.cityLignano;
+    case 'bjelovar':
+      return AppLocalizations.of(context)!.cityBjelovar;
     case 'olympics':
       return AppLocalizations.of(context)!.olympics;
     default:
-      return AppLocalizations.of(context)!.cityPrague;
+      return AppLocalizations.of(context)!.cityUnknown;
   }
 }
 

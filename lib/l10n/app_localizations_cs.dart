@@ -37,7 +37,7 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get limitsText =>
-      '1) MS a olympiáda: Limity jsou převzaty od World Aquatics. Pro některé země mohou být tvrdší. Kvalifikace pro plavání probíhá od 1. března 2027 do 18. června 2028 (včetně). B limity jsou stanoveny připočtením 1 % k času A. Limity na 50 m (kromě volného způsobu) platí pouze pro plavce, kteří jsou již kvalifikováni v jiné disciplíně. Přímá kvalifikace na 50 m probíhá prostřednictvím Světového poháru v plavání. \n\n2) ME a Univerziáda: Limity platí pro Czech Aquatics (Český svaz plaveckých sportů) a pro jakoukoli jinou federaci se budou lišit. České limity vycházejí z 16. nebo 8. místa z nejlepších výkonů na posledních 3 mistrovstvích Evropy nebo poslední Univerziádě.';
+      '**1) MS a olympiáda**: Limity jsou převzaty od World Aquatics. Pro některé země mohou být tvrdší. Kvalifikace pro plavání probíhá od 1. března 2027 do 18. června 2028 (včetně). B limity jsou stanoveny připočtením 1 % k času A. Limity na 50 m (kromě volného způsobu) platí pouze pro plavce, kteří jsou již kvalifikováni v jiné disciplíně. Přímá kvalifikace na 50 m probíhá prostřednictvím Světového poháru v plavání. \n\n**2) ME a Univerziáda**: Limity platí pro Czech Aquatics (Český svaz plaveckých sportů) a pro jakoukoli jinou federaci se budou lišit. České limity vycházejí z 16. nebo 8. místa z nejlepších výkonů na posledních 3 mistrovstvích Evropy nebo poslední Univerziádě.';
 
   @override
   String get men => 'Muži';
@@ -158,7 +158,7 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get pointsSeasonText =>
-      'Protože některé federace používají starší tabulky bodů pro své vlastní účely, přidali jsme možnost si je vybrat. Pro ty kteří nejsou s těmito pojmy obeznámeni, to vysvětlíme. \n\nNapříklad možnost \'sezóna 24/25\' znamená, že body jsou počítány podle tabulek vydaných dne 1. 9. 2024 pro krátký bazén a 1. 1. 2025 pro dlouhý bazén. Tabulky jsou platné po dobu jednoho roku od data vydání. \n\nPokud začíná nová zimní sezóna (krátký bazén) a ještě nejsou k dispozici nové tabulky pro letní sezónu (dlouhý bazén), použijí se poslední letní tabulky.';
+      'Protože některé federace používají starší tabulky bodů pro své vlastní účely, přidali jsme možnost si je vybrat. Pro ty kteří nejsou s těmito pojmy obeznámeni, to vysvětlíme. \n\nNapříklad možnost *sezóna 24/25* znamená, že body jsou počítány podle tabulek vydaných dne 1. 9. 2024 pro krátký bazén a 1. 1. 2025 pro dlouhý bazén. Tabulky jsou platné po dobu jednoho roku od data vydání.';
 
   @override
   String get disciplineNotExist => 'Zvolená disciplína neexistuje!';
@@ -216,6 +216,21 @@ class AppLocalizationsCs extends AppLocalizations {
 
   @override
   String get cityMunich => 'Mnichov';
+
+  @override
+  String get cityIstanbul => 'Istanbul';
+
+  @override
+  String get cityChungcheong => 'Chungcheong';
+
+  @override
+  String get cityLignano => 'Lignano';
+
+  @override
+  String get cityBjelovar => 'Bjelovar';
+
+  @override
+  String get cityUnknown => 'Neznámé';
 
   @override
   String get olympics => 'Olympiáda';

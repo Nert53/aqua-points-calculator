@@ -37,7 +37,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get limitsText =>
-      '1) Mondiali e Olimpiadi: I limiti sono presi da World Aquatics. Per alcuni paesi potrebbero essere più difficili. La qualificazione per il nuoto va dal 1 marzo 2027 al 18 giugno 2028 (incluso). I limiti B sono determinati aggiungendo l\'1% al tempo A. I limiti per i 50m (eccetto stile libero) sono validi solo per i nuotatori già qualificati in qualsiasi altro evento. La qualificazione diretta per i 50m avviene attraverso la Coppa del Mondo di nuoto. \n\n2) Europei e Universiadi: I limiti sono validi per Czech Aquatics e per qualsiasi altra federazione saranno diversi. I limiti cechi si basano sul 16° o 8° posto dei migliori degli ultimi 3 Campionati Europei o dell\'ultima Universiade.';
+      '**1) Mondiali e Olimpiadi**: I limiti sono presi da World Aquatics. Per alcuni paesi potrebbero essere più difficili. La qualificazione per il nuoto va dal 1 marzo 2027 al 18 giugno 2028 (incluso). I limiti B sono determinati aggiungendo l\'1% al tempo A. I limiti per i 50m (eccetto stile libero) sono validi solo per i nuotatori già qualificati in qualsiasi altro evento. La qualificazione diretta per i 50m avviene attraverso la Coppa del Mondo di nuoto. \n\n**2) Europei e Universiadi**: I limiti sono validi per Czech Aquatics e per qualsiasi altra federazione saranno diversi. I limiti cechi si basano sul 16° o 8° posto dei migliori degli ultimi 3 Campionati Europei o dell\'ultima Universiade.';
 
   @override
   String get men => 'Uomini';
@@ -158,7 +158,7 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get pointsSeasonText =>
-      'Poiché alcune federazioni utilizzano tabelle dei punteggi più vecchie per i propri scopi, abbiamo aggiunto la possibilità di sceglierle. Per chi non è familiare con questi termini, lo spieghiamo. \n\nAd esempio, l\'opzione \'stagione 24/25\' significa che i punteggi sono calcolati secondo le tabelle rilasciate il 01.09.2024 per la corta distanza e il 01.01.2025 per la lunga distanza. Le tabelle sono valide per un anno dalla data di rilascio. \n\nSe inizia una nuova stagione invernale (corta distanza) e non ci sono ancora nuove tabelle per la stagione estiva (lunga distanza), vengono utilizzate le ultime tabelle estive.';
+      'Poiché alcune federazioni utilizzano tabelle dei punteggi più vecchie per i propri scopi, abbiamo aggiunto la possibilità di sceglierle. Per chi non è familiare con questi termini, lo spieghiamo. \n\nAd esempio, l\'opzione *stagione 24/25* significa che i punteggi sono calcolati secondo le tabelle rilasciate il 01.09.2024 per la corta distanza e il 01.01.2025 per la lunga distanza. Le tabelle sono valide per un anno dalla data di rilascio.';
 
   @override
   String get disciplineNotExist => 'La gara scelta non esiste!';
@@ -217,6 +217,21 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get cityMunich => 'Monaco di Baviera';
+
+  @override
+  String get cityIstanbul => 'Istanbul';
+
+  @override
+  String get cityChungcheong => 'Chungcheong';
+
+  @override
+  String get cityLignano => 'Lignano';
+
+  @override
+  String get cityBjelovar => 'Bjelovar';
+
+  @override
+  String get cityUnknown => 'Sconosciuto';
 
   @override
   String get olympics => 'Olimpiadi';
