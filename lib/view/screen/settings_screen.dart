@@ -160,7 +160,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 showDialog(
                     context: context,
                     builder: (BuildContext context) {
-                      return InfoSimpleDialog(
+                      return MarkdownSimpleDialog(
                           dialogWidth: dialogWidth,
                           mainIcon: Icons.scoreboard_outlined,
                           title: AppLocalizations.of(context)!.pointsSeason,
@@ -176,7 +176,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 showDialog(
                     context: context,
                     builder: (BuildContext context) {
-                      return InfoSimpleDialog(
+                      return MarkdownSimpleDialog(
                           dialogWidth: dialogWidth,
                           mainIcon: Icons.timer_outlined,
                           title: AppLocalizations.of(context)!.limits,
