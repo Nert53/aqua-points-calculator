@@ -43,6 +43,10 @@ If you download the app from the mobile stores mentioned above and you like it, 
 
 ## Versions changelog 
 
+#### v1.6.4
+- Added new WR and WJR.
+- Added new limits for 2026/2027 season.
+
 #### v1.6.3
 - Added changelog.
 - Fixed bugs.

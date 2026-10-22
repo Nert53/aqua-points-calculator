@@ -1,6 +1,6 @@
 String lastTableUpdateYear = '2026';
-String lastRecordUpdateDate = '7. 10. 2026';
-String lastJuniorRecordUpdateDate = '31. 05. 2026';
+String lastRecordUpdateDate = '21. 10. 2026';
+String lastJuniorRecordUpdateDate = '21. 10. 2026';
 
 String facebookUrl = 'https://www.facebook.com/umimplavat';
 String instagramUrl = 'https://www.instagram.com/umimplavat.cz';
@@ -14,9 +14,13 @@ String rateAppAndroid =
 String rateAppWeb =
     'mailto:vojtanetrh@gmail.com?subject=Thanks%20for%20Aqua%20Points';
 String appVersion =
-    '1.6.3'; // manual because of the problems with 'package_info_plus'
+    '1.6.4'; // manual because of the problems with 'package_info_plus'
 
-String changeLogMarkdown = '''#### **v1.6.3**
+String changeLogMarkdown = '''#### **v1.6.4**
+- Added new WR and WJR.
+- Added new limits for 2026/2027 season.
+
+#### **v1.6.3**
 - Added changelog.
 - Fixed bugs.
 - Added new WR.
