@@ -12,8 +12,13 @@ import 'package:fina_points_calculator/utils/junior_mode_notifier.dart';
 
 enum Competition {
   beijing2026("Beijing '26", 2026, 'scm', 'worlds', false, 'Beijing'),
-  munich2026("Munich '26", 2026, 'lcm', 'europe', true, 'Munich'),
   budapest2027("Budapest '27", 2027, 'lcm', 'worlds', false, 'Budapest'),
+  chungcheong2027(
+      "Chungcheong '27", 2027, 'lcm', 'universiade', false, 'Chungcheong'),
+  istanbul2027("Istanbul '27", 2027, 'lcm', 'europeansu23', true, 'Istanbul'),
+  lignano2027("Lignano '27", 2027, 'lcm', 'eyof', true, 'Lignano'),
+  bjelovar2027("Bjelovar '27", 2027, 'lcm', 'europeans', true, 'Bjelovar'),
+  juniorWorlds2027("Junior Worlds '27", 2027, 'lcm', 'worlds', true, ''),
   olympics2028("Olympics '28", 2028, 'lcm', 'olympics', false, 'Los Angeles');
 
   const Competition(this.displayName, this.year, this.course, this.type,
@@ -71,7 +76,7 @@ class _LimitsScreenState extends State<LimitsScreen> {
       if (PreferencesService.isJuniorMode() &&
           selectedCompetition.type != 'olympics') {
         _getLimits(
-            'assets/limit_times/${selectedCompetition.type}_${selectedCompetition.course}_junior_${selectedCompetition.year}.json');
+            'assets/limit_times/juniors/${selectedCompetition.type}_${selectedCompetition.course}_${selectedCompetition.year}.json');
       } else {
         _getLimits(
             'assets/limit_times/${selectedCompetition.type}_${selectedCompetition.course}_${selectedCompetition.year}.json');
@@ -133,7 +138,7 @@ class _LimitsScreenState extends State<LimitsScreen> {
       if (PreferencesService.isJuniorMode() &&
           selectedCompetition.type != 'olympics') {
         _getLimits(
-            'assets/limit_times/${selectedCompetition.type}_${selectedCompetition.course}_junior_${selectedCompetition.year}.json');
+            'assets/limit_times/juniors/${selectedCompetition.type}_${selectedCompetition.course}_${selectedCompetition.year}.json');
       } else {
         _getLimits(
             'assets/limit_times/${selectedCompetition.type}_${selectedCompetition.course}_${selectedCompetition.year}.json');
@@ -148,7 +153,7 @@ class _LimitsScreenState extends State<LimitsScreen> {
       if (PreferencesService.isJuniorMode() &&
           selectedCompetition.type != 'olympics') {
         _getLimits(
-            'assets/limit_times/${selectedCompetition.type}_${selectedCompetition.course}_junior_${selectedCompetition.year}.json');
+            'assets/limit_times/juniors/${selectedCompetition.type}_${selectedCompetition.course}_${selectedCompetition.year}.json');
       } else {
         _getLimits(
             'assets/limit_times/${selectedCompetition.type}_${selectedCompetition.course}_${selectedCompetition.year}.json');
@@ -164,41 +169,46 @@ class _LimitsScreenState extends State<LimitsScreen> {
 
   @override
   Widget build(BuildContext context) {
+    final availableCompetitions = _availableCompetitions();
+
     return Column(
       children: [
         SizedBox(
           height: 8,
         ),
-        Wrap(
-          spacing: 8.0,
-          alignment: WrapAlignment.center,
-          children: () {
-            final availableCompetitions = _availableCompetitions();
-            return List<Widget>.generate(availableCompetitions.length,
-                (int index) {
+        SizedBox(
+          height: 48,
+          child: ListView.builder(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.symmetric(horizontal: 10.0),
+            itemCount: availableCompetitions.length,
+            itemBuilder: (context, index) {
               final comp = availableCompetitions[index];
               String localizedCity = getLocalizedCity(context, comp.city);
               if (comp.displayName.contains('Olympics')) {
                 localizedCity = getLocalizedCity(context, 'olympics');
               }
 
-              return ChoiceChip(
-                label: Text(
-                    "$localizedCity '${comp.year.toString().substring(2)}"),
-                side: BorderSide(
-                  color: selectedCompetition == comp
-                      ? Theme.of(context).colorScheme.primary
-                      : Colors.grey,
+              return Padding(
+                padding: const EdgeInsets.only(right: 6.0),
+                child: ChoiceChip(
+                  label: Text(
+                      "$localizedCity '${comp.year.toString().substring(2)}"),
+                  side: BorderSide(
+                    color: selectedCompetition == comp
+                        ? Theme.of(context).colorScheme.primary
+                        : Colors.grey,
+                  ),
+                  selected: selectedCompetition == comp,
+                  onSelected: (bool selected) {
+                    setState(() {
+                      _changeCompetition(comp);
+                    });
+                  },
                 ),
-                selected: selectedCompetition == comp,
-                onSelected: (bool selected) {
-                  setState(() {
-                    _changeCompetition(comp);
-                  });
-                },
               );
-            });
-          }(),
+            },
+          ),
         ),
         Divider(
           thickness: 2,
@@ -237,7 +247,7 @@ class _LimitsScreenState extends State<LimitsScreen> {
               future: PreferencesService.isJuniorMode() &&
                       selectedCompetition.type != 'olympics'
                   ? _getLimits(
-                      'assets/limit_times/${selectedCompetition.type}_${selectedCompetition.course}_junior_${selectedCompetition.year}.json')
+                      'assets/limit_times/juniors/${selectedCompetition.type}_${selectedCompetition.course}_${selectedCompetition.year}.json')
                   : _getLimits(
                       'assets/limit_times/${selectedCompetition.type}_${selectedCompetition.course}_${selectedCompetition.year}.json'),
               builder: (context, model) {
