@@ -1,0 +1,184 @@
+[
+  {
+    "eventDistance": "50 m",
+    "eventStroke": "Freestyle",
+    "limitTimeA": "24.03",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "100 m",
+    "eventStroke": "Freestyle",
+    "limitTimeA": "52.08",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "200 m",
+    "eventStroke": "Freestyle",
+    "limitTimeA": "1:55.04",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "400 m",
+    "eventStroke": "Freestyle",
+    "limitTimeA": "4:06.60",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "1500 m",
+    "eventStroke": "Freestyle",
+    "limitTimeA": "16:15.03",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "100 m",
+    "eventStroke": "Backstroke",
+    "limitTimeA": "58.66",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "200 m",
+    "eventStroke": "Backstroke",
+    "limitTimeA": "2:08.99",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "100 m",
+    "eventStroke": "Breaststroke",
+    "limitTimeA": "1:05.54",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "200 m",
+    "eventStroke": "Breaststroke",
+    "limitTimeA": "2:22.90",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "100 m",
+    "eventStroke": "Butterfly",
+    "limitTimeA": "57.04",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "200 m",
+    "eventStroke": "Butterfly",
+    "limitTimeA": "2:06.61",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "200 m",
+    "eventStroke": "Medley",
+    "limitTimeA": "2:10.48",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "400 m",
+    "eventStroke": "Medley",
+    "limitTimeA": "4:39.72",
+    "limitTimeB": "",
+    "gender": "men"
+  },
+  {
+    "eventDistance": "50 m",
+    "eventStroke": "Freestyle",
+    "limitTimeA": "27.09",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "100 m",
+    "eventStroke": "Freestyle",
+    "limitTimeA": "58.43",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "200 m",
+    "eventStroke": "Freestyle",
+    "limitTimeA": "2:07.85",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "400 m",
+    "eventStroke": "Freestyle",
+    "limitTimeA": "4:28.86",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "800 m",
+    "eventStroke": "Freestyle",
+    "limitTimeA": "9:08.90",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "100 m",
+    "eventStroke": "Backstroke",
+    "limitTimeA": "1:05.58",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "200 m",
+    "eventStroke": "Backstroke",
+    "limitTimeA": "2:21.18",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "100 m",
+    "eventStroke": "Breaststroke",
+    "limitTimeA": "1:13.42",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "200 m",
+    "eventStroke": "Breaststroke",
+    "limitTimeA": "2:38.40",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "100 m",
+    "eventStroke": "Butterfly",
+    "limitTimeA": "1:03.75",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "200 m",
+    "eventStroke": "Butterfly",
+    "limitTimeA": "2:21.77",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "200 m",
+    "eventStroke": "Medley",
+    "limitTimeA": "2:24.27",
+    "limitTimeB": "",
+    "gender": "women"
+  },
+  {
+    "eventDistance": "400 m",
+    "eventStroke": "Medley",
+    "limitTimeA": "5:05.51",
+    "limitTimeB": "",
+    "gender": "women"
+  }
+]
