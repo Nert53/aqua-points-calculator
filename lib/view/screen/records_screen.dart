@@ -8,6 +8,7 @@ import 'package:fina_points_calculator/l10n/app_localizations.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:fina_points_calculator/utils/shared_preference_service.dart';
 import 'package:fina_points_calculator/utils/junior_mode_notifier.dart';
+import 'package:fina_points_calculator/view/widget/load_error.dart';
 
 enum Gender {
   men('Men', Icons.male_outlined),
@@ -218,6 +219,10 @@ class _RecordsScreenState extends State<RecordsScreen> {
                     ? 'assets/wr_times/juniors/${selectedGender!.name.toLowerCase().replaceAll(' ', '_')}_${selectedCourse!.value.toLowerCase()}_junior.json'
                     : 'assets/wr_times/${selectedGender!.name.toLowerCase().replaceAll(' ', '_')}_${selectedCourse!.value.toLowerCase().substring(0, 3)}.json'),
                 builder: (context, model) {
+                  if (model.hasError) {
+                    debugPrint('Failed to load records: ${model.error}');
+                    return const LoadError();
+                  }
                   if (model.data?.isNotEmpty ?? false) {
                     return ListView.separated(
                       separatorBuilder: (BuildContext context, int index) =>
@@ -298,7 +303,8 @@ class _RecordsScreenState extends State<RecordsScreen> {
                                 children: [
                                   Text(
                                       '${record.athlete} (${record.nationality})'),
-                                  Text(record.competition),
+                                  Text(
+                                      '${record.competition} \u2022 ${record.raceType}'),
                                   Text(
                                       '$recordDateDay ${recordDateMonth.toLowerCase()} $recordDateYear  \u2022 ${record.locationCity}, ${record.locationCountry}'),
                                 ],

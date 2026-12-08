@@ -4,6 +4,7 @@ import 'package:fina_points_calculator/model/limit_model.dart';
 import 'package:fina_points_calculator/utils/locale_func.dart';
 import 'package:fina_points_calculator/utils/points_func.dart';
 import 'package:fina_points_calculator/view/widget/limits_skeleton.dart';
+import 'package:fina_points_calculator/view/widget/load_error.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:fina_points_calculator/l10n/app_localizations.dart';
@@ -18,7 +19,7 @@ enum Competition {
   istanbul2027("Istanbul '27", 2027, 'lcm', 'europeansu23', true, 'Istanbul'),
   lignano2027("Lignano '27", 2027, 'lcm', 'eyof', true, 'Lignano'),
   bjelovar2027("Bjelovar '27", 2027, 'lcm', 'europeans', true, 'Bjelovar'),
-  juniorWorlds2027("Junior Worlds '27", 2027, 'lcm', 'worlds', true, ''),
+  juniorWorlds2027("Junior Worlds '27", 2027, 'lcm', 'worlds', true, 'Oeiras'),
   olympics2028("Olympics '28", 2028, 'lcm', 'olympics', false, 'Los Angeles');
 
   const Competition(this.displayName, this.year, this.course, this.type,
@@ -253,6 +254,9 @@ class _LimitsScreenState extends State<LimitsScreen> {
               builder: (context, model) {
                 if (model.connectionState == ConnectionState.waiting) {
                   return LimitsSkeleton();
+                } else if (model.hasError || !model.hasData) {
+                  debugPrint('Failed to load limits: ${model.error}');
+                  return const LoadError();
                 } else {
                   return ListView.separated(
                     itemCount: model.data!.length,
