@@ -14,7 +14,8 @@
         "Date": "20-Mar-26",
         "Splits": "20.88",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 100m Freestyle",
@@ -25,13 +26,14 @@
         "Athlete": "PAN Zhanle",
         "NF Code": "CHN",
         "Gender": "M",
-        "Competition": "Olympic Games Paris 2024",
+        "Competition": "Olympic Games Paris",
         "Country": "France",
         "City": "Paris",
         "Date": "31-Jul-24",
         "Splits": "22.28, 46.40",
         "Tags": "RS",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 200m Freestyle",
@@ -42,13 +44,14 @@
         "Athlete": "BIEDERMANN Paul",
         "NF Code": "GER",
         "Gender": "M",
-        "Competition": "13th FINA World Championships 2009",
+        "Competition": "13th FINA World Championships",
         "Country": "Italy",
         "City": "Rome",
         "Date": "28-Jul-09",
         "Splits": "24.23, 50.12, 01:16.30, 01:42.00",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 400m Freestyle",
@@ -59,13 +62,14 @@
         "Athlete": "MÄRTENS Lukas",
         "NF Code": "GER",
         "Gender": "M",
-        "Competition": "Malmsten Swim Open Stockholm 2025",
+        "Competition": "Malmsten Swim Open Stockholm",
         "Country": "Sweden",
         "City": "Stockholm",
         "Date": "12-Apr-25",
         "Splits": "24.75, 51.90, 1:19.65, 1:47.55, 2:15.83, 2:44.01, 3:12.39, 3:39.96",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 800m Freestyle",
@@ -76,13 +80,14 @@
         "Athlete": "ZHANG Lin",
         "NF Code": "CHN",
         "Gender": "M",
-        "Competition": "13th FINA World Championships 2009",
+        "Competition": "13th FINA World Championships",
         "Country": "Italy",
         "City": "Rome",
         "Date": "29-Jul-09",
         "Splits": "26.94, 55.20, 01:24.04, 01:52.55, 02:21.16, 02:49.87, 03:18.58, 03:46.79, 04:15.02, 04:43.28, 05:11.79, 05:40.36, 06:09.26, 06:38.03, 07:06.13, 07:32.12",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 1500m Freestyle",
@@ -99,7 +104,8 @@
         "Date": "15-Aug-26",
         "Splits": "26.42, 54.89, 01:23.64, 01:52.43, 02:21.39, 02:50.49, 03:19.40, 03:48.38, 04:17.26, 04:46.25, 05:15.52, 05:44.51, 06:13.42, 06:42.52, 07:11.69, 07:40.85, 08:09.93, 08:39.09, 09:08.23, 09:37.34, 10:06.38, 10:35.69, 11:04.76, 11:33.98, 12:03.18, 12:32.33, 13:01.40, 13:30.61, 13:59.40, 14:26.79",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 50m Backstroke",
@@ -116,7 +122,8 @@
         "Date": "27-Jul-23",
         "Splits": "23.55",
         "Tags": "SF",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Semifinal"
     },
     {
         "Event": "Men 100m Backstroke",
@@ -127,13 +134,14 @@
         "Athlete": "CECCON Thomas",
         "NF Code": "ITA",
         "Gender": "M",
-        "Competition": "19th FINA World Championships Budapest 2022",
+        "Competition": "19th FINA World Championships Budapest",
         "Country": "Hungary",
         "City": "Budapest",
         "Date": "20-Jun-22",
         "Splits": "25.14, 51.60",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 200m Backstroke",
@@ -144,13 +152,14 @@
         "Athlete": "PEIRSOL Aaron",
         "NF Code": "USA",
         "Gender": "M",
-        "Competition": "13th FINA World Championships 2009",
+        "Competition": "13th FINA World Championships",
         "Country": "Italy",
         "City": "Rome",
         "Date": "31-Jul-09",
         "Splits": "26.52, 54.90, 01:23.30, 01:51.92",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 50m Breaststroke",
@@ -161,13 +170,14 @@
         "Athlete": "PEATY Adam",
         "NF Code": "GBR",
         "Gender": "M",
-        "Competition": "17th FINA World Championships 2017",
+        "Competition": "17th FINA World Championships",
         "Country": "Hungary",
         "City": "Budapest",
         "Date": "25-Jul-17",
         "Splits": "25.95",
         "Tags": "SF",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Semifinal"
     },
     {
         "Event": "Men 100m Breaststroke",
@@ -178,13 +188,14 @@
         "Athlete": "PEATY Adam",
         "NF Code": "GBR",
         "Gender": "M",
-        "Competition": "18th FINA World Championships 2019",
+        "Competition": "18th FINA World Championships",
         "Country": "Republic of Korea",
         "City": "Gwangju",
         "Date": "21-Jul-19",
         "Splits": "26.63, 56.88",
         "Tags": "SF",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Semifinal"
     },
     {
         "Event": "Men 200m Breaststroke",
@@ -195,13 +206,14 @@
         "Athlete": "OHASHI Shin",
         "NF Code": "JPN",
         "Gender": "M",
-        "Competition": "Asian Games 2026",
+        "Competition": "Asian Games",
         "Country": "Japan",
         "City": "Tokyo",
         "Date": "24-Sep-26",
         "Splits": "28.27, 59.89, 01:32.40, 02:04.83",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 50m Butterfly",
@@ -218,7 +230,8 @@
         "Date": "1-Jul-18",
         "Splits": "22.27",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 100m Butterfly",
@@ -229,13 +242,14 @@
         "Athlete": "DRESSEL Caeleb",
         "NF Code": "USA",
         "Gender": "M",
-        "Competition": "Olympic Games Tokyo 2020",
+        "Competition": "Olympic Games Tokyo",
         "Country": "Japan",
         "City": "Tokyo",
         "Date": "31-Jul-21",
         "Splits": "23.00, 49.45",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 200m Butterfly",
@@ -246,13 +260,14 @@
         "Athlete": "MILAK Kristof",
         "NF Code": "HUN",
         "Gender": "M",
-        "Competition": "19th FINA World Championships Budapest 2022",
+        "Competition": "19th FINA World Championships Budapest",
         "Country": "Hungary",
         "City": "Budapest",
         "Date": "21-Jun-22",
         "Splits": "24.19, 51.89, 01:20.51, 01:50.34",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 200m Medley",
@@ -263,13 +278,14 @@
         "Athlete": "MARCHAND Leon",
         "NF Code": "FRA",
         "Gender": "M",
-        "Competition": "World Aquatics Championships - Singapore 2025",
+        "Competition": "World Aquatics Championships - Singapore",
         "Country": "Singapore",
         "City": "Singapore",
         "Date": "30-Jul-25",
         "Splits": "24.10, 52.50, 01:24.63, 01:52.69",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Semifinal"
     },
     {
         "Event": "Men 400m Medley",
@@ -280,13 +296,14 @@
         "Athlete": "MARCHAND Leon",
         "NF Code": "FRA",
         "Gender": "M",
-        "Competition": "World Aquatics Championships - Fukuoka 2023",
+        "Competition": "World Aquatics Championships - Fukuoka",
         "Country": "Japan",
         "City": "Fukuoka",
         "Date": "23-Jul-23",
         "Splits": "25.77, 54.66, 01:26.06, 01:56.64, 02:30.51, 03:04.28, 03:34.11, 04:02.50",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 4x100m Freestyle Relay",
@@ -297,13 +314,14 @@
         "Athlete": "PHELPS Michael, JONES Cullen, WEBER-GALE Garrett, LEZAK Jason",
         "NF Code": "USA",
         "Gender": "M",
-        "Competition": "Olympic Games Beijing 2008",
+        "Competition": "Olympic Games Beijing",
         "Country": "People's Republic of China",
         "City": "Beijing",
         "Date": "11-Aug-08",
         "Splits": "23.31, 47.51, 01:09.40, 01:34.53, 01:57.21, 02:22.18, 02:43.68, 03:08.24",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 4x200m Freestyle Relay",
@@ -314,13 +332,14 @@
         "Athlete": "LOCHTE Ryan, WALTERS David, BERENS Richard, PHELPS Michael",
         "NF Code": "USA",
         "Gender": "M",
-        "Competition": "13th FINA World Championships 2009",
+        "Competition": "13th FINA World Championships",
         "Country": "Italy",
         "City": "Rome",
         "Date": "31-Jul-09",
         "Splits": "24.73, 51.26, 01:17.97, 01:44.49, 02:08.79, 02:35.33, 03:02.29, 03:28.62, 03:51.97, 04:17.84, 04:45.27, 05:14.09, 05:38.24, 06:04.74, 06:32.09, 06:58.55",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Men 4x100m Medley Relay",
@@ -331,12 +350,13 @@
         "Athlete": "MURPHY Ryan, DRESSEL Caeleb, ANDREW Michael, APPLE Zach",
         "NF Code": "USA",
         "Gender": "M",
-        "Competition": "Olympic Games Tokyo 2020",
+        "Competition": "Olympic Games Tokyo",
         "Country": "Japan",
         "City": "Tokyo",
         "Date": "1-Aug-21",
         "Splits": "25.21, 52.31, 01:19.00, 01:50.80, 02:13.48, 02:39.83, 03:01.77, 03:26.78",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     }
 ]

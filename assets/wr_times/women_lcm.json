@@ -14,7 +14,8 @@
         "Date": "15-Aug-26",
         "Splits": "23.19",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 100m Freestyle",
@@ -31,7 +32,8 @@
         "Date": "27-Jun-26",
         "Splits": "24.98, 51.68",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 200m Freestyle",
@@ -42,13 +44,14 @@
         "Athlete": "TITMUS Ariarne",
         "NF Code": "AUS",
         "Gender": "W",
-        "Competition": "2024 AUS Olympic Trials",
+        "Competition": "AUS Olympic Trials",
         "Country": "Australia",
         "City": "Brisbane",
         "Date": "12-Jun-24",
         "Splits": "26.64, 55.13, 01:23.95, 01:52.23",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 400m Freestyle",
@@ -59,13 +62,14 @@
         "Athlete": "MCINTOSH Summer",
         "NF Code": "CAN",
         "Gender": "W",
-        "Competition": "Canadian Swimming Trials 2025",
+        "Competition": "Canadian Swimming Trials",
         "Country": "Canada",
         "City": "Victoria",
         "Date": "07-Jun-25",
         "Splits": "27.22, 56.95, 1:26.56, 1:56.42, 2:26.04, 2:55.65, 3:25.12, 3:54.18",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 800m Freestyle",
@@ -82,7 +86,8 @@
         "Date": "03-May-25",
         "Splits": "27.59, 57.57, 1:27.58, 1:58.38, 2:29.05, 3:00.08, 3:30.78, 4:01.78, 4:32.25, 5:02.99, 5:33.49, 6:04.27, 6:34.70, 7:05.37, 7:35.66, 8:04.12",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 1500m Freestyle",
@@ -93,13 +98,14 @@
         "Athlete": "LEDECKY Katie",
         "NF Code": "USA",
         "Gender": "W",
-        "Competition": "Indianapolis PSS 2018",
+        "Competition": "Indianapolis PSS",
         "Country": "United States of America",
         "City": "Indianapolis",
         "Date": "16-May-18",
         "Splits": "28.09, 58.50, 01:29.26, 02:00.25, 02:31.11, 03:02.50, 03:33.71, 04:04.88, 04:35.86, 05:06.82, 05:37.52, 06:08.29, 06:39.28, 07:10.13, 07:40.88, 08:11.70, 08:42.52, 09:13.20, 09:43.96, 10:14.83, 10:45.43, 11:16.15, 11:47.05, 12:17.94, 12:48.62, 13:19.43, 13:50.27, 14:20.71, 14:51.26, 15:20.48",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 50m Backstroke",
@@ -116,7 +122,8 @@
         "Date": "13-Aug-26",
         "Splits": "26.56",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 100m Backstroke",
@@ -127,13 +134,14 @@
         "Athlete": "SMITH Regan",
         "NF Code": "USA",
         "Gender": "W",
-        "Competition": "2024 U.S. Olympic Trials",
+        "Competition": "U.S. Olympic Trials",
         "Country": "United States of America",
         "City": "Indianapolis",
         "Date": "18-Jun-24",
         "Splits": "27.94, 57.13",
         "Tags": "",
-        "Status": "Pending"
+        "Status": "Pending",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 200m Backstroke",
@@ -144,13 +152,14 @@
         "Athlete": "MCKEOWN Kaylee",
         "NF Code": "AUS",
         "Gender": "W",
-        "Competition": "NSW State Open Championships 2023",
+        "Competition": "NSW State Open Championships",
         "Country": "Australia",
         "City": "Sydney",
         "Date": "10-Mar-23",
         "Splits": "29.34, 01:00.73, 01:31.84, 02:03.14",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 50m Breaststroke",
@@ -161,13 +170,14 @@
         "Athlete": "MEILUTYTE Ruta",
         "NF Code": "LTU",
         "Gender": "W",
-        "Competition": "World Aquatics Championships - Fukuoka 2023",
+        "Competition": "World Aquatics Championships - Fukuoka",
         "Country": "Japan",
         "City": "Fukuoka",
         "Date": "30-Jul-23",
         "Splits": "29.16",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 100m Breaststroke",
@@ -178,13 +188,14 @@
         "Athlete": "KING Lilly",
         "NF Code": "USA",
         "Gender": "W",
-        "Competition": "17th FINA World Championships 2017",
+        "Competition": "17th FINA World Championships",
         "Country": "Hungary",
         "City": "Budapest",
         "Date": "25-Jul-17",
         "Splits": "29.80, 01:04.13",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 200m Breaststroke",
@@ -195,13 +206,14 @@
         "Athlete": "CHIKUNOVA Evgeniia",
         "NF Code": "RUS",
         "Gender": "W",
-        "Competition": "Russian National Championships (50m)",
+        "Competition": "Russian National Championships",
         "Country": "Russian Federation",
         "City": "Kazan",
         "Date": "21-Apr-23",
         "Splits": "32.13, 01:07.28, 01:42.47, 02:17.55",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 50m Butterfly",
@@ -212,13 +224,14 @@
         "Athlete": "SJOESTROEM Sarah",
         "NF Code": "SWE",
         "Gender": "W",
-        "Competition": "Swedish National Championships (50m)",
+        "Competition": "Swedish National Championships",
         "Country": "Sweden",
         "City": "Boras",
         "Date": "5-Jul-14",
         "Splits": "24.43",
-        "Tags": "H",
-        "Status": "Approved"
+        "Tags": "",
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 100m Butterfly",
@@ -232,10 +245,11 @@
         "Competition": "Fort Lauderdale Open",
         "Country": "United States of America",
         "City": "Fort Lauderdale, Florida",
-        "Date": "08-May-26",
+        "Date": "02-May-26",
         "Splits": "25.09, 54.33",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 200m Butterfly",
@@ -246,13 +260,14 @@
         "Athlete": "MCINTOSH Summer",
         "NF Code": "CAN",
         "Gender": "W",
-        "Competition": "Canadian Swimming Trials 2026",
+        "Competition": "Canadian Swimming Trials",
         "Country": "Canada",
         "City": "Montreal",
         "Date": "05-Jul-26",
         "Splits": "27.45, 58.21, 01:29.73, 02:01.65",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 200m Medley",
@@ -263,13 +278,14 @@
         "Athlete": "MCINTOSH Summer",
         "NF Code": "CAN",
         "Gender": "W",
-        "Competition": "Canadian Swimming Trials 2025",
+        "Competition": "Canadian Swimming Trials",
         "Country": "Canada",
         "City": "Victoria",
         "Date": "09-Jun-25",
         "Splits": "27.19, 57.99, 01:35.75, 02:05.70",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 400m Medley",
@@ -280,13 +296,14 @@
         "Athlete": "MCINTOSH Summer",
         "NF Code": "CAN",
         "Gender": "W",
-        "Competition": "Canadian Swimming Trials 2025",
+        "Competition": "Canadian Swimming Trials",
         "Country": "Canada",
         "City": "Victoria",
         "Date": "11-Jun-25",
         "Splits": "27.75, 59.18, 01:32.36, 02:05.31, 02:43.67, 03:23.33, 03:54.28, 04:23.65",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 4x100m Freestyle Relay",
@@ -297,13 +314,14 @@
         "Athlete": "MCKEON Emma, O'CALLAGHAN Mollie, HARRIS Meg, JACK Shayna",
         "NF Code": "AUS",
         "Gender": "W",
-        "Competition": "World Aquatics Championships - Fukuoka 2023",
+        "Competition": "World Aquatics Championships - Fukuoka",
         "Country": "Japan",
         "City": "Fukuoka",
         "Date": "23-Jul-23",
         "Splits": "25.63, 52.08, 01:16.96, 01:43.77, 02:08.57, 02:36.06, 03:00.67, 03:27.96",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 4x200m Freestyle Relay",
@@ -314,13 +332,14 @@
         "Athlete": "O'CALLAGHAN Mollie, THROSSELL Brianna, TITMUS Ariarne, JACK Shayna",
         "NF Code": "AUS",
         "Gender": "W",
-        "Competition": "World Aquatics Championships - Fukuoka 2023",
+        "Competition": "World Aquatics Championships - Fukuoka",
         "Country": "Japan",
         "City": "Fukuoka",
         "Date": "27-Jul-23",
         "Splits": "26.76, 55.67, 01:24.83, 01:53.66, 02:19.78, 02:49.43, 03:19.95, 03:49.29, 04:15.42, 04:44.83, 05:15.11, 05:45.09, 06:11.20, 06:39.67, 07:08.90, 07:37.50",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "Approved",
+        "RaceType": "Final"
     },
     {
         "Event": "Women 4x100m Medley Relay",
@@ -331,12 +350,13 @@
         "Athlete": "SMITH Regan, DOUGLASS Kate, WALSH Gretchen, HUSKE Torri",
         "NF Code": "USA",
         "Gender": "W",
-        "Competition": "World Aquatics Championships - Singapore 2025",
+        "Competition": "World Aquatics Championships - Singapore",
         "Country": "Singapore",
         "City": "Singapore",
         "Date": "03-Aug-25",
         "Splits": "27.78, 57.57, 1:27.33, 2:01.84, 2:26.72, 2:56.82, 3:21.55, 3:49.34",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     }
 ]

@@ -8,29 +8,31 @@
         "Athlete": "ALEXY Jack, SAMMON Patrick, DOUGLASS Kate, HUSKE Torri",
         "NF Code": "USA",
         "Gender": "X",
-        "Competition": "World Aquatics Championships - Singapore 2025",
+        "Competition": "World Aquatics Championships - Singapore",
         "Country": "Singapore",
         "City": "Singapore",
         "Date": "02-Aug-25",
         "Splits": "22.46, 46.91, 1:08.68, 1:33.61, 1:58.34, 2:26.04, 2:50.12, 3:18.48",
         "Tags": "",
-        "Status": ""
+        "Status": "",
+        "RaceType": "Final"
     },
     {
         "Event": "Mixed 4x100m Medley Relay",
         "Pool": "LCM",
         "Record Description": "Meet Record",
         "Record": "WR",
-        "Time": "03:37.43",
-        "Athlete": "FINK Nic, WALSH Gretchen, HUSKE Torri, MURPHY Ryan",
+        "Time": "03:36.70",
+        "Athlete": "MODGLIN Will, MATHIAS Van, WALSH Gretchen, DOUGLASS Kate",
         "NF Code": "USA",
         "Gender": "X",
-        "Competition": "Olympic Games Paris 2024",
-        "Country": "France",
-        "City": "Paris",
-        "Date": "03-Aug-24",
-        "Splits": "24.98, 52.08, 01:18.92, 01:50.37, 02:15.53, 02:45.55, 03:10.13, 03:37.43",
+        "Competition": "Pan Pacific Championships",
+        "Country": "United States of America",
+        "City": "Irvine",
+        "Date": "12-Aug-26",
+        "Splits": "25.30, 53.40, 1:19.78, 1:50.70, 2:15.97, 2:45.69, 3:09.78, 3:36.70",
         "Tags": "",
-        "Status": "Approved"
+        "Status": "",
+        "RaceType": "Final"
     }
 ]
