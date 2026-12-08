@@ -120,8 +120,8 @@ class _MainPageState extends State<MainPage> {
                     tooltip: 'Opens calculator.',
                   ),
                   NavigationDestination(
-                    icon: const Icon(Icons.view_list_outlined),
-                    selectedIcon: const Icon(Icons.view_list),
+                    icon: const Icon(Icons.star_outline),
+                    selectedIcon: const Icon(Icons.star),
                     label: AppLocalizations.of(context)!.records,
                     tooltip: 'Opens world records list.',
                   ),
