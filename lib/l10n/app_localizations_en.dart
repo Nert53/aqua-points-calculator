@@ -43,6 +43,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get tableBaseTimes => 'Table base times';
 
   @override
+  String get failedToLoadData => 'Failed to load data.';
+
+  @override
   String get men => 'Men';
 
   @override

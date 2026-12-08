@@ -43,6 +43,9 @@ class AppLocalizationsCs extends AppLocalizations {
   String get tableBaseTimes => 'Základní časy tabulek';
 
   @override
+  String get failedToLoadData => 'Data se nepodařilo načíst.';
+
+  @override
   String get men => 'Muži';
 
   @override

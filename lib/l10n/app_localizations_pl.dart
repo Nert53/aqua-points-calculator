@@ -43,6 +43,9 @@ class AppLocalizationsPl extends AppLocalizations {
   String get tableBaseTimes => 'Czasy bazowe tabel';
 
   @override
+  String get failedToLoadData => 'Nie udało się wczytać danych.';
+
+  @override
   String get men => 'Mężczyźni';
 
   @override

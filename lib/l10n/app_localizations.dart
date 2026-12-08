@@ -170,6 +170,12 @@ abstract class AppLocalizations {
   /// **'Table base times'**
   String get tableBaseTimes;
 
+  /// No description provided for @failedToLoadData.
+  ///
+  /// In en, this message translates to:
+  /// **'Failed to load data.'**
+  String get failedToLoadData;
+
   /// No description provided for @men.
   ///
   /// In en, this message translates to:

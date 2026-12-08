@@ -10,6 +10,7 @@
     "limits": "Limity",
     "limitsText": "**1) MS a olympiáda**: Limity jsou převzaty od World Aquatics. Pro některé země mohou být tvrdší. Kvalifikace pro plavání probíhá od 1. března 2027 do 18. června 2028 (včetně). B limity jsou stanoveny připočtením 1 % k času A. Limity na 50 m (kromě volného způsobu) platí pouze pro plavce, kteří jsou již kvalifikováni v jiné disciplíně. Přímá kvalifikace na 50 m probíhá prostřednictvím Světového poháru v plavání. \n\n**2) ME a Univerziáda**: Limity platí pro Czech Aquatics (Český svaz plaveckých sportů) a pro jakoukoli jinou federaci se budou lišit. České limity vycházejí z 16. nebo 8. místa z nejlepších výkonů na posledních 3 mistrovstvích Evropy nebo poslední Univerziádě.",
     "tableBaseTimes": "Základní časy tabulek",
+    "failedToLoadData": "Data se nepodařilo načíst.",
     "men": "Muži",
     "women": "Ženy",
     "mixed": "Mix",
