@@ -1,6 +1,6 @@
 String lastTableUpdateYear = '2026';
-String lastRecordUpdateDate = '21. 10. 2026';
-String lastJuniorRecordUpdateDate = '21. 10. 2026';
+String lastRecordUpdateDate = '7. 12. 2026';
+String lastJuniorRecordUpdateDate = '7. 12. 2026';
 
 String facebookUrl = 'https://www.facebook.com/umimplavat';
 String instagramUrl = 'https://www.instagram.com/umimplavat.cz';
