@@ -2,6 +2,7 @@ import 'dart:developer';
 import 'package:fina_points_calculator/firebase_options.dart';
 import 'package:fina_points_calculator/l10n/app_localizations.dart';
 import 'package:fina_points_calculator/utils/shared_preference_service.dart';
+import 'package:fina_points_calculator/view/screen/base_times_screen.dart';
 import 'package:fina_points_calculator/view/screen/calculator_screen.dart';
 import 'package:fina_points_calculator/view/screen/limits_screen.dart';
 import 'package:fina_points_calculator/view/screen/main_page.dart';
@@ -71,6 +72,26 @@ final _router =
             builder: (BuildContext context, GoRouterState state) {
               return SettingsScreen();
             },
+            routes: [
+              GoRoute(
+                path: 'base-times',
+                builder: (BuildContext context, GoRouterState state) {
+                  return const BaseTimesSeasonsScreen();
+                },
+                routes: [
+                  GoRoute(
+                    path: ':season',
+                    builder: (BuildContext context, GoRouterState state) {
+                      final value = state.pathParameters['season'];
+                      final season = Season.values.firstWhere(
+                          (s) => s.value == value,
+                          orElse: () => Season.values.first);
+                      return BaseTimesScreen(season: season);
+                    },
+                  ),
+                ],
+              ),
+            ],
           ),
         ])
       ]),

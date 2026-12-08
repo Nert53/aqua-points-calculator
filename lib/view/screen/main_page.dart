@@ -30,7 +30,12 @@ class _MainPageState extends State<MainPage> {
           parameters: {'time': DateTime.now().toString()});
     }
 
-    widget.navigationShell.goBranch(index);
+    // tapping the already selected tab returns to its first screen
+    // (e.g. from Table base times back to Settings)
+    widget.navigationShell.goBranch(
+      index,
+      initialLocation: index == widget.navigationShell.currentIndex,
+    );
   }
 
   /// True when a page was pushed on top of the current tab
