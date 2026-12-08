@@ -3,7 +3,7 @@ import 'package:fina_points_calculator/theme/theme_provider.dart';
 import 'package:fina_points_calculator/utils/constants.dart';
 import 'package:fina_points_calculator/utils/shared_preference_service.dart';
 import 'package:fina_points_calculator/utils/junior_mode_notifier.dart';
-import 'package:fina_points_calculator/view/widget/info_simple_dialog.dart';
+import 'package:go_router/go_router.dart';
 import 'package:fina_points_calculator/view/widget/markdown_simple_dialog.dart';
 import 'package:fina_points_calculator/view/widget/warning_snackbar.dart';
 import 'package:firebase_analytics/firebase_analytics.dart';
@@ -184,6 +184,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
                               AppLocalizations.of(context)!.limitsText);
                     });
               },
+            ),
+            ListTile(
+              title: Text(AppLocalizations.of(context)!.tableBaseTimes),
+              leading: const Icon(Icons.table_chart_outlined),
+              onTap: () => context.push('/settings/base-times'),
             ),
             Divider(),
             ListTile(

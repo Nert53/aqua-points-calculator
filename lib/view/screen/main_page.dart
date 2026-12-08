@@ -33,6 +33,20 @@ class _MainPageState extends State<MainPage> {
     widget.navigationShell.goBranch(index);
   }
 
+  /// True when a page was pushed on top of the current tab
+  /// (e.g. Settings -> Table base times), so the app bar shows a back button.
+  bool _hasPushedPage(BuildContext context) {
+    final matches =
+        GoRouter.of(context).routerDelegate.currentConfiguration.matches;
+    if (matches.isEmpty) return false;
+    RouteMatchBase walker = matches.last;
+    while (walker is ShellRouteMatch) {
+      if (walker.matches.length > 1) return true;
+      walker = walker.matches.last;
+    }
+    return false;
+  }
+
   @override
   Widget build(BuildContext context) {
     bool displayNavigationRail = MediaQuery.of(context).size.width > 800
@@ -46,9 +60,17 @@ class _MainPageState extends State<MainPage> {
     bool showBaseTimeUpdateDate =
         extendedNaviagtionRail && widget.navigationShell.currentIndex == 0;
     bool showHideKeyboardButton = MediaQuery.of(context).viewInsets.bottom > 0;
+    bool showBackButton = _hasPushedPage(context);
 
     return Scaffold(
         appBar: AppBar(
+          leading: showBackButton
+              ? IconButton(
+                  icon: Icon(Icons.adaptive.arrow_back),
+                  tooltip: MaterialLocalizations.of(context).backButtonTooltip,
+                  onPressed: () => context.pop(),
+                )
+              : null,
           title: const Text('Aqua Points Calculator'),
           actions: [
             if (showHideKeyboardButton)
