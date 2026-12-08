@@ -17,6 +17,7 @@ class WorldRecord {
   final String locationCity;
   final String locationCountry;
   final bool isNew;
+  final String raceType;
 
   WorldRecord({
     required this.athlete,
@@ -34,6 +35,7 @@ class WorldRecord {
     required this.locationCity,
     required this.locationCountry,
     required this.isNew,
+    required this.raceType,
   });
 
   factory WorldRecord.fromJson(Map<String, dynamic> json) {
@@ -80,6 +82,7 @@ class WorldRecord {
       locationCity: json['City'] as String,
       locationCountry: json['Country'] as String,
       isNew: isNew,
+      raceType: json['RaceType'] as String? ?? '',
     );
   }
 }
