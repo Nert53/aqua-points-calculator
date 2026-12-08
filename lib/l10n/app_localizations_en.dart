@@ -236,6 +236,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get cityBjelovar => 'Bjelovar';
 
   @override
+  String get cityOeiras => 'Oeiras';
+
+  @override
   String get cityUnknown => 'Unknown';
 
   @override

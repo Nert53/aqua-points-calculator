@@ -548,6 +548,12 @@ abstract class AppLocalizations {
   /// **'Bjelovar'**
   String get cityBjelovar;
 
+  /// No description provided for @cityOeiras.
+  ///
+  /// In en, this message translates to:
+  /// **'Oeiras'**
+  String get cityOeiras;
+
   /// No description provided for @cityUnknown.
   ///
   /// In en, this message translates to:

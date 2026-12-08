@@ -108,6 +108,8 @@ String getLocalizedCity(BuildContext context, String city) {
       return AppLocalizations.of(context)!.cityLignano;
     case 'bjelovar':
       return AppLocalizations.of(context)!.cityBjelovar;
+    case 'oeiras':
+      return AppLocalizations.of(context)!.cityOeiras;
     case 'olympics':
       return AppLocalizations.of(context)!.olympics;
     default:
