@@ -36,11 +36,11 @@ class BaseTimesSeasonsScreen extends StatelessWidget {
 }
 
 enum _BaseCourse {
-  lcm('LCM'),
-  scm('SCM');
+  lcm,
+  scm;
 
-  const _BaseCourse(this.label);
-  final String label;
+  String label(AppLocalizations loc) =>
+      this == _BaseCourse.lcm ? loc.lcm : loc.scm;
 }
 
 /// One row of the table: the same discipline for men (left) and women (right),
@@ -136,16 +136,17 @@ class _BaseTimesScreenState extends State<BaseTimesScreen> {
         children: [
           const SizedBox(height: 8),
           SizedBox(
-            height: 48,
+            height: 40,
             child: ListView(
               scrollDirection: Axis.horizontal,
+              shrinkWrap: true,
               padding: const EdgeInsets.symmetric(horizontal: 10.0),
               children: [
                 for (final course in _BaseCourse.values)
                   Padding(
                     padding: const EdgeInsets.only(right: 6.0),
                     child: ChoiceChip(
-                      label: Text(course.label),
+                      label: Text(course.label(loc)),
                       side: BorderSide(
                         color: _course == course
                             ? Theme.of(context).colorScheme.primary
