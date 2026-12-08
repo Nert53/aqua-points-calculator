@@ -14,9 +14,15 @@ String rateAppAndroid =
 String rateAppWeb =
     'mailto:vojtanetrh@gmail.com?subject=Thanks%20for%20Aqua%20Points';
 String appVersion =
-    '1.6.4'; // manual because of the problems with 'package_info_plus'
+    '1.7.0'; // manual because of the problems with 'package_info_plus'
 
-String changeLogMarkdown = '''#### **v1.6.4**
+String changeLogMarkdown = '''#### **v1.7.0**
+- Added new WR and WJR from Beijing.
+- Fixed wrong WR and WJR.
+- Addded race type of each WR and WJR.
+- Added option to open table base times.
+
+#### **v1.6.4**
 - Added new WR and WJR.
 - Added new limits for 2026/2027 season.
 
