@@ -40,6 +40,9 @@ class AppLocalizationsIt extends AppLocalizations {
       '**1) Mondiali e Olimpiadi**: I limiti sono presi da World Aquatics. Per alcuni paesi potrebbero essere più difficili. La qualificazione per il nuoto va dal 1 marzo 2027 al 18 giugno 2028 (incluso). I limiti B sono determinati aggiungendo l\'1% al tempo A. I limiti per i 50m (eccetto stile libero) sono validi solo per i nuotatori già qualificati in qualsiasi altro evento. La qualificazione diretta per i 50m avviene attraverso la Coppa del Mondo di nuoto. \n\n**2) Europei e Universiadi**: I limiti sono validi per Czech Aquatics e per qualsiasi altra federazione saranno diversi. I limiti cechi si basano sul 16° o 8° posto dei migliori degli ultimi 3 Campionati Europei o dell\'ultima Universiade.';
 
   @override
+  String get tableBaseTimes => 'Tempi base delle tabelle';
+
+  @override
   String get men => 'Uomini';
 
   @override
