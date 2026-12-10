@@ -43,6 +43,12 @@ If you download the app from the mobile stores mentioned above and you like it, 
 
 ## Versions changelog 
 
+#### **v1.7.0**
+- Added new WR and WJR from Beijing.
+- Fixed wrong WR and WJR.
+- Addded race type of each WR and WJR.
+- Added option to open table base times.
+
 #### v1.6.4
 - Added new WR and WJR.
 - Added new limits for 2026/2027 season.
