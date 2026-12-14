@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:fina_points_calculator/model/world_record_model.dart';
 import 'package:fina_points_calculator/utils/constants.dart';
 import 'package:fina_points_calculator/utils/locale_func.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:fina_points_calculator/l10n/app_localizations.dart';
 import 'package:flutter_svg/svg.dart';

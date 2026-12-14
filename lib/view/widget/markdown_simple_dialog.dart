@@ -1,5 +1,5 @@
 import 'package:fina_points_calculator/l10n/app_localizations.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_markdown_plus/flutter_markdown_plus.dart';
 
 class MarkdownSimpleDialog extends StatelessWidget {

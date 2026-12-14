@@ -5,7 +5,7 @@ import 'package:fina_points_calculator/view/screen/calculator_screen.dart'
     show Season;
 import 'package:fina_points_calculator/view/widget/limits_skeleton.dart';
 import 'package:fina_points_calculator/view/widget/load_error.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
 

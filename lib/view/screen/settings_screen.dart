@@ -8,7 +8,7 @@ import 'package:fina_points_calculator/view/widget/markdown_simple_dialog.dart';
 import 'package:fina_points_calculator/view/widget/warning_snackbar.dart';
 import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:flutter/gestures.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:provider/provider.dart';
 import 'dart:async';
@@ -347,10 +347,19 @@ class _SettingsScreenState extends State<SettingsScreen> {
                                             'assets/icons/instagram_black.svg', // On click should redirect to an URL
                                             width: 32,
                                             height: 32,
-                                            color: Theme.of(context)
-                                                .textTheme
-                                                .bodyMedium!
-                                                .color,
+                                            colorFilter: Theme.of(context)
+                                                        .textTheme
+                                                        .bodyMedium!
+                                                        .color ==
+                                                    null
+                                                ? null
+                                                : ColorFilter.mode(
+                                                    Theme.of(context)
+                                                        .textTheme
+                                                        .bodyMedium!
+                                                        .color!,
+                                                    BlendMode.srcIn,
+                                                  ),
                                           ),
                                         ),
                                       ),

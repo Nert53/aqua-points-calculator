@@ -1,7 +1,7 @@
 import 'dart:ui';
 import 'package:fina_points_calculator/theme/theme.dart';
 import 'package:fina_points_calculator/utils/shared_preference_service.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ThemeProvider with ChangeNotifier, WidgetsBindingObserver {
   ThemeData _themeData = lightMode;

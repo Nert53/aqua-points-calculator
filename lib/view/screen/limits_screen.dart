@@ -5,7 +5,7 @@ import 'package:fina_points_calculator/utils/locale_func.dart';
 import 'package:fina_points_calculator/utils/points_func.dart';
 import 'package:fina_points_calculator/view/widget/limits_skeleton.dart';
 import 'package:fina_points_calculator/view/widget/load_error.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:fina_points_calculator/l10n/app_localizations.dart';
 import 'package:fina_points_calculator/utils/shared_preference_service.dart';
@@ -337,7 +337,12 @@ class _LimitRowState extends State<LimitRow> {
         transform: Matrix4.identity()
           ..setEntry(3, 2, 0.001) // perspective
           ..rotateX(_highlighted ? -0.2 : 0.0)
-          ..scale(_highlighted ? 1.1 : 1.0),
+          ..scaleByDouble(
+            _highlighted ? 1.1 : 1.0,
+            _highlighted ? 1.1 : 1.0,
+            _highlighted ? 1.1 : 1.0,
+            1.0,
+          ),
         transformAlignment: Alignment.center,
         height: 80,
         child: Row(
